@@ -1,0 +1,72 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+.outer
+{
+    height:100vh;
+    background-color: aqua;
+    background-image: url("C:/Users/Yeshwanth/Major_Project/background1.jpg");
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+.inner
+{
+    height:55vmin;
+    width:55vmin;
+    background-color: transparent;
+    border-radius: 15px;
+    color:white;
+    background: linear-gradient(135deg,rgba(255,255,255,0.1),rgba(255,255,255,0));
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+}
+#title
+{
+    font-size: 45px;
+}
+.titlebox
+{
+    height:100px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom: 20px;
+
+}
+#btn
+{
+    height:40px;
+    width:150px;
+    border-radius: 15px;
+}
+#mid
+{
+    height:30px;
+    font-size: 30px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.psdbox
+{
+    margin-top: 40px;
+}
+.btnbox
+{
+    margin-top: 50px;
+}
+input
+{
+    height:25px;
+    width:250px;
+    border-radius:5px;
+    margin-top: 5px;
+}
+button:hover
+{
+    cursor: pointer;
+}

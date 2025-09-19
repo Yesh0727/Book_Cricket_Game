@@ -1,0 +1,198 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+
+#title
+{
+    height:50px;
+    align-content:center;
+    background-color:white;
+    text-align: center;
+    font-size: 30px;
+    color:black;
+    border:2px solid black;
+    text-transform:uppercase;
+}
+body
+{
+    background-image: url("https://ih0.redbubble.net/image.535093553.8474/flat,550x550,075,f.u2.jpg");
+    background-size:cover;
+}
+.outerOvers
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.overs
+{
+    height:200px;
+    width:70vmin;
+    border-radius:15px;
+    border:2px solid white;
+    color:white;
+    margin-top:30px;
+    margin-left:30px;
+}
+#inp
+{
+    margin-left: 147px;
+    height:20px;
+    width:220px;
+    color: black;
+}
+#ow
+{
+    height:50px;
+    width:100%;
+    align-content: center;
+    text-align:center;
+    font-size:25px;
+    margin-top: 5px;
+}
+
+#ok
+{
+    height:25px;
+    width:120px;
+    margin-left: 200px;
+    margin-top: 10px;
+    border-radius:5px;
+}
+
+.outer
+{
+    height:47vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.inner
+{
+    height:55vmin;
+    width:70vmin;
+    background-color:none;
+    border-radius: 15px;
+    margin-left:25px;
+    margin-top: 80px;
+    color:white;
+    border:2px solid white;
+}
+#score
+{
+    text-align:center;
+    padding-top: 10px;
+    font-size:35px;
+}
+.play
+{
+    
+    height:35px;
+    width:100px;
+    margin-left:40.5%;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+#score1
+{
+    text-align: center;
+}
+
+
+.player1box
+{
+    font-size: 15px;
+}
+
+
+
+.middle
+{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+    font-size: 20px;
+}
+.mid2
+{
+    width:170px;
+    display: flex;
+    justify-content:space-around;
+}
+#p1Overs
+{
+    border-left:50px;
+}
+.p1Details
+{
+    width:70px;
+    height:40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#target
+{
+    height:40px;
+    width:150px;
+    align-content: center;
+    text-align: center;
+    margin-top:30px;
+    background-color: aqua;
+    border-radius:10px;
+    margin-left:185px;
+    color: black;
+}
+
+#result
+{
+    height:40px;
+    width:250px;
+    align-content: center;
+    text-align: center;
+    margin-top:20px;
+    background-color: aqua;
+    border-radius:10px;
+    margin-left:130px;
+    color: black;
+}
+.result
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#reset
+{
+    height:35px;
+    width:100px;
+    margin-left:40.5%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.play:hover
+{
+    cursor: pointer;
+}
+
+#reset:hover
+{
+    cursor: pointer;
+}
+
+#ok:hover
+{
+    cursor: pointer;
+}
+
+#inp
+{
+    cursor: pointer;
+}

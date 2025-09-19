@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Cricket</title>
+    <link rel="stylesheet" href="bcCss.css">
+</head>
+<body>
+    <p id="title">Book Cricket</p>
+    <div class="outerOvers">
+        <div class="overs">
+            <p id="ow">SELECT OVERS</p>
+            <select id="inp" class="o">
+                <option value="2">2</option>
+                <option value="5">5</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+                <option value="20">20</option>
+            </select>
+            <p id="ow">SELECT WICKETS</p>
+            <select id="inp" class="w">
+                <option value="2">2</option>
+                <option value="5">5</option>
+                <option value="7">7</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+                <option value="20">20</option>
+            </select>
+            <div class="okbox">
+                <button id="ok">OK</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="outer">
+        <div class="inner">
+            <p id="score">SCORE</p>
+            <button class="play">Play</button>
+            <div class="middle">
+                <div class="player1sbox">
+                    <p id="player1">Player 1</p>
+                    <p id="score1">Score</p>
+                </div>
+                <div class="mid2">
+                    <div class="p1Details">
+                       <div>
+                            <p id="p1Score">00</p>
+                            <p id="p1Overs">0</p>
+                       </div>
+                       <p>-</p>
+                        <div class="p1Wickets">
+                            <p id="p1Wickets">0</p>
+                        </div>
+                    </div>
+                    <div class="p2Details">
+                        <div>
+                            <p id="p2Score">00</p>
+                            <p id="p2Overs">0</p>
+                        </div>
+                        <p>-</p>
+                        <div class="p2Wickets">
+                            <p id="p2Wickets">0</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="player2sbox">
+                    <p id="player2">Player 2</p>
+                    <p id="score2">Score</p>
+                </div>
+            </div>
+            <p id="result">WINNER</p>
+            <button id="reset">RESET</button>  
+        </div>
+        
+    </div>
+    <script src="bcScript.js"></script>
+</body>
+</html>
